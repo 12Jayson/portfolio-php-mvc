@@ -1,0 +1,46 @@
+// scss/pages/_admin.scss
+.admin-main-content {
+    flex: 1;
+    background-color: darken($bg-dark, 2%); // Un poco más oscuro que el sidebar
+    padding: 2.5rem;
+    color: $text-light;
+
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+        color: $text-light;
+    }
+
+    .admin-table-container {
+        background-color: $bg-card;
+        border-radius: 12px;
+        padding: 1.5rem;
+        border: 1px solid rgba($text-muted, 0.1);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    .admin-table {
+        width: 100%;
+        border-collapse: collapse;
+        
+        th {
+            text-align: left;
+            padding: 1rem;
+            color: $accent-color;
+            border-bottom: 2px solid rgba($text-muted, 0.1);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba($text-muted, 0.05);
+            color: $text-muted;
+            
+            strong { color: $text-light; }
+        }
+
+        .btn-view { color: $accent-color; background: none; border: none; cursor: pointer; font-size: 1.1rem; }
+        .btn-delete { color: #f87171; background: none; border: none; cursor: pointer; font-size: 1.1rem; margin-left: 10px; }
+    }
+}

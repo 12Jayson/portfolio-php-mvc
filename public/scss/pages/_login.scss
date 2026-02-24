@@ -1,0 +1,66 @@
+// public/scss/pages/_login.scss
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: $bg-dark;
+
+    .form-card {
+        background-color: $bg-card;
+        padding: 2.5rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        width: 100%;
+        max-width: 400px;
+
+        h2 {
+            color: $accent-color;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-size: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            
+            label {
+                display: block;
+                color: $text-muted;
+                margin-bottom: 0.5rem;
+                font-size: 0.9rem;
+            }
+
+            input {
+                width: 100%;
+                padding: 12px;
+                background: rgba($bg-dark, 0.5);
+                border: 1px solid rgba($text-muted, 0.2);
+                border-radius: 6px;
+                color: $text-light;
+                outline: none;
+
+                &:focus {
+                    border-color: $secondary-color;
+                }
+            }
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 12px;
+            background-color: $secondary-color;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s;
+
+            &:hover {
+                background-color: lighten($secondary-color, 5%);
+                transform: translateY(-2px);
+            }
+        }
+    }
+}

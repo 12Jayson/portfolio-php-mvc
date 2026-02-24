@@ -1,20 +1,23 @@
-// 1. Utils (Variables y Mixins primero para que estén disponibles en el resto)
+// 1. Utils
 @import 'utils/variables';
 @import 'utils/mixins';
 
-// 2. Base (Reset y Tipografía)
+// 2. Base
 @import 'base/reset';
 @import 'base/typography';
 
-// 3. Layout (Estructura global)
+// 3. Layout
 @import 'layout/navbar';
+@import 'layout/sidebar';   // <--- NUEVO: Estructura del menú lateral
 @import 'layout/section';
 @import 'layout/footer';
 
-// 4. Components (Piezas reutilizables)
+// 4. Components
 @import 'components/buttons';
 @import 'components/cards';
 @import 'components/forms';
 
-// 5. Pages (Estilos específicos)
+// 5. Pages
 @import 'pages/home';
+@import 'pages/dashboard';
+@import 'pages/login';   // <--- NUEVO: Estilos específicos para la página de login

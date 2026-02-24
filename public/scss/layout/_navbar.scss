@@ -28,6 +28,7 @@
 
     .nav-links {
         display: flex;
+        align-items: center; // Asegura que el botón y enlaces estén alineados
         gap: 30px;
 
         a {
@@ -38,6 +39,21 @@
 
             &:hover {
                 color: $secondary-color;
+            }
+        }
+
+        // Estilo específico para el botón de Login
+        .btn-login {
+            padding: 8px 18px;
+            border: 1px solid $secondary-color;
+            border-radius: 6px;
+            color: $text-light;
+            transition: all 0.3s ease;
+
+            &:hover {
+                background-color: $secondary-color;
+                color: white;
+                box-shadow: 0 0 15px rgba($secondary-color, 0.3);
             }
         }
     }

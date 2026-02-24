@@ -1,0 +1,54 @@
+// scss/layout/_sidebar.scss
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 260px;
+    background-color: $bg-dark; // Tu variable de fondo oscuro
+    color: $text-light;
+    padding: 2rem 1.5rem;
+    border-right: 1px solid rgba($text-muted, 0.1);
+    
+    .sidebar-header {
+        margin-bottom: 2.5rem;
+        h3 {
+            color: $accent-color;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    }
+
+    .sidebar-nav ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+            margin-bottom: 0.5rem;
+
+            a {
+                color: $text-muted;
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+                padding: 0.75rem 1rem;
+                border-radius: 8px;
+                transition: all 0.3s ease;
+
+                i { margin-right: 12px; font-size: 1.1rem; }
+
+                &:hover {
+                    background-color: rgba($primary-color, 0.2);
+                    color: $text-light;
+                }
+
+                &.active {
+                    background-color: $primary-color;
+                    color: white;
+                }
+            }
+        }
+    }
+}
