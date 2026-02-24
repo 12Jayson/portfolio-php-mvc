@@ -1,0 +1,161 @@
+// --- HERO SECTION ---
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+    background: radial-gradient(circle at 85% 15%, rgba($secondary-color, 0.12), transparent 45%);
+
+    .hero-content {
+        max-width: 850px;
+        .badge {
+            display: inline-block;
+            padding: 8px 18px;
+            background: rgba($secondary-color, 0.1);
+            color: $accent-color;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            border-left: 3px solid $secondary-color;
+        }
+        h1 {
+            font-size: clamp(2.8rem, 7vw, 4.5rem);
+            line-height: 1.05;
+            margin-bottom: 30px;
+            font-weight: 800;
+            color: $text-light;
+        }
+        .summary {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: $text-muted;
+            margin-bottom: 45px;
+            strong { color: $text-light; border-bottom: 2px solid $secondary-color; }
+        }
+    }
+}
+
+// --- PROJECTS GRID ---
+.projects {
+    background-color: rgba($bg-card, 0.2);
+    
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 35px;
+        margin-top: 60px;
+    }
+
+    .project-card {
+        background: $bg-card;
+        border-radius: 16px;
+        padding: 40px;
+        border: 1px solid rgba($text-muted, 0.1);
+        display: flex;
+        flex-direction: column;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+        &:hover {
+            border-color: rgba($secondary-color, 0.5);
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        &.featured {
+            grid-column: span 2;
+            background: linear-gradient(145deg, $bg-card, #111827);
+            border-bottom: 4px solid $secondary-color;
+            @media (max-width: 1100px) { grid-column: span 1; }
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .project-tag {
+            color: $secondary-color;
+            font-weight: 800;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .tech-main {
+            background: rgba($accent-color, 0.1);
+            color: $accent-color;
+            font-size: 0.65rem;
+            padding: 4px 10px;
+            border-radius: 50px;
+            border: 1px solid rgba($accent-color, 0.2);
+            font-weight: 700;
+        }
+
+        h3 { font-size: 1.7rem; margin-bottom: 18px; color: $text-light; letter-spacing: -0.5px; }
+        p { color: $text-muted; line-height: 1.7; margin-bottom: 30px; flex-grow: 1; font-size: 1rem; }
+
+        .tech-stack {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+            span {
+                font-size: 0.7rem;
+                background: rgba($bg-dark, 0.6);
+                padding: 5px 12px;
+                border-radius: 6px;
+                color: $text-muted;
+                border: 1px solid rgba($text-muted, 0.05);
+            }
+        }
+
+        .project-link {
+            color: $text-light;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            &:hover { color: $secondary-color; text-decoration: underline; }
+        }
+    }
+}
+
+// --- CONTACT SECTION ---
+.contact {
+    padding: 120px 0;
+    .contact-wrapper {
+        max-width: 650px;
+        margin: 60px auto 0;
+        background: $bg-card;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+    .form-group {
+        margin-bottom: 25px;
+        input, textarea {
+            width: 100%;
+            padding: 18px;
+            background: darken($bg-dark, 3%);
+            border: 1px solid rgba($text-muted, 0.2);
+            border-radius: 6px;
+            color: white;
+            font-family: inherit;
+            transition: border-color 0.3s;
+            &:focus { border-color: $secondary-color; outline: none; background: $bg-dark; }
+        }
+    }
+    .btn { width: 100%; padding: 18px; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+}
+
+// --- RESPONSIVE ADJUSTMENTS ---
+@media (max-width: 768px) {
+    .hero { text-align: center; .hero-cta { flex-direction: column; gap: 15px; .btn { margin: 0; width: 100%; } } }
+    .contact .contact-wrapper { padding: 30px; }
+}

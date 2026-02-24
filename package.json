@@ -1,0 +1,16 @@
+{
+  "name": "porfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "sass-dev": "sass --watch public/scss/styles.scss:public/css/style.css",
+  "sass-build": "sass --no-source-map public/scss/style.scss:public/css/style.css"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}

@@ -1,0 +1,25 @@
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &-primary {
+        background-color: $secondary-color;
+        color: white;
+        &:hover { background-color: darken($secondary-color, 10%); }
+    }
+
+    &-outline {
+        border: 1px solid $text-muted;
+        color: $text-light;
+        margin-left: 15px;
+        &:hover {
+            border-color: $text-light;
+            background: rgba($text-light, 0.05);
+        }
+    }
+}
